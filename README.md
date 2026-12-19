@@ -1,16 +1,76 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Hi 👋, I'm Sandeep Kumar Yadav
 
-Currently, two official plugins are available:
+### Aspiring Full Stack Developer | B.Tech CSE Student
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+I am passionate about building web applications and solving real-world problems through technology. Currently, I am improving my skills in frontend and backend development.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👨‍💻 About Me
 
-## Expanding the ESLint configuration
+- 🎓 B.Tech Computer Science Student
+- 💻 Interested in Full Stack Web Development
+- 🌱 Currently learning Backend Development
+- 🎯 Focused on building practical projects
+- 📚 Practicing Java and Data Structures & Algorithms
+- 🤝 Open to learning and collaborating on projects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Technical Skills
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
+
+**Backend & Database**
+- Node.js (Learning)
+- MongoDB
+- MySQL
+
+**Programming & Tools**
+- Java
+- Data Structures & Algorithms
+- Git & GitHub
+- VS Code
+
+---
+
+## 🚀 Featured Projects
+
+### 🛒 React Shopping Cart
+- Built using React.js and JavaScript.
+- Implemented product and cart functionality.
+- Practiced API integration and state management.
+
+[View Repository](https://github.com/sandeep7360/React_Shopping_Cart_yt_2026) | [Live Demo](https://react-shopping-cart-yt-2026-six.vercel.app/)
+
+### 🍽️ React Recipe App
+- Recipe application using TheMealDB API.
+- Practiced API fetching and displaying data.
+
+### 🌦️ Weather App
+- Weather application using API integration.
+- Practiced handling and displaying weather data
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandeep7360&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandeep7360&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: [sandeep7360](https://github.com/sandeep7360)
+- LinkedIn: [Sandeep Kumar Yadav](https://linkedin.com/in/sandeep-kumar-yadav-a7a992433)
+- Email: s7360537@gmail.com
+
+---
+
+⭐ *Focused on continuous learning and building meaningful projects.*
